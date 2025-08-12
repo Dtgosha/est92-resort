@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Est92 Resort - Admin Login</title>
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header">
+  <div class="container nav">
+    <h1 class="brand">Est92 Resort</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="admin-login">
+    <h2>Admin Login</h2>
+    <form id="adminLoginForm">
+      <div class="form-row">
+        <label>Username</label>
+        <input type="text" id="adminUser" required />
+      </div>
+      <div class="form-row">
+        <label>Password</label>
+        <input type="password" id="adminPass" required />
+      </div>
+      <div class="form-row">
+        <button type="submit">Login</button>
+        <button type="button" onclick="location.href='index.html'">Cancel</button>
+      </div>
+      <div id="adminMsg" class="message"></div>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">Contact: +91 7340821920 | Email: dtgosha11@gmail.com</div>
+</footer>
+<script src="script.js"></script>
+</body></html>
